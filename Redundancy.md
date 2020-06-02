@@ -12,9 +12,9 @@ meta-sol adds an additional rootfs partition and a capability to run completely 
 
 Uboot -> /boot/initrd (initramfs)
 
-> create ramdisk
-> initramfs checks hash of roofts blob
-> if blob hash is correct, expand blob into ramdisk
-> if blob hash fails, check next partition and repeat
-> switch-root to ramdisk rootfs
+* create ramdisk
+* initramfs checks hash of roofts blob
+* if blob hash is correct, expand blob into ramdisk
+* if blob hash fails, check next partition and repeat
+* switch-root to ramdisk rootfs
 
